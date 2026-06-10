@@ -10,7 +10,7 @@ def fn_ms(arr, left, right) -> [...]:
         return sArr
 
 
-def merge(arr, left, mid, right):
+def merge(arr, left, mid, right) -> [...]:
 
     i = left
     j = mid + 1
